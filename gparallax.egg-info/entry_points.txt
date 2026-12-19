@@ -1,0 +1,2 @@
+[console_scripts]
+parallax = parallax.cli.main:main
